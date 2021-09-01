@@ -1,3 +1,3 @@
 Welcome to the AstroJacobLi wiki!
 
-- [Research]
+- [Research](https://github.com/AstroJacobLi/AstroJacobLi/wiki/Research)
